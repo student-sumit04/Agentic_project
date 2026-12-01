@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+langchain-groq>=1.1,<2
+langgraph>=1.2,<2
+chromadb>=1.5,<2
+pytest
